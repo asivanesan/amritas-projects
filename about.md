@@ -5,7 +5,7 @@ I'm a second year **Computer Science** student at *UC San Diego* (Class of 2029)
 ## 🎉 What I like to do
 - [running,hiking,collecting smiskis]
 - [and eating]
-- [favorite food is definitely kbbq]
+- [favorite food is definitely kbbq!]
 
 
 ## 🔗 Find me
