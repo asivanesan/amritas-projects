@@ -11,7 +11,7 @@ I'm a second year **Computer Science** student at *UC San Diego* (Class of 2029)
 ## 🔗 Find me
 - [LinkedIn](https://www.linkedin.com/in/amrita-sivanesan/)
 
-![a photo of my favorite music album](https://catchgroove.com/wp-content/uploads/2020/07/img_6277.jpg)
+![a photo of my favorite hiking adventure](https://www.nps.gov/common/uploads/structured_data/769E01AF-98C8-ECA3-7799030A09A7F685.jpg)
 
 <u>Thanks for visiting!</u>
 
